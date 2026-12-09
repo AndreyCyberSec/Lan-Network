@@ -37,27 +37,21 @@ Construção e configuração de uma rede local utilizando Cisco Packet Tracer, 
 
 ## 6. Implementation
 
-Descrever a montagem, as conexões e as configurações realizadas.
+
 
 ## 7. Connectivity Tests
 
-Registrar os testes executados e seus resultados.
+
 
 ## 8. ARP and ICMP Analysis
 
-Explicar como os dispositivos descobriram os endereços MAC e como ocorreu a comunicação ICMP.
+
 
 ## 9. Troubleshooting
 
-Documentar os problemas introduzidos, os sintomas observados, as hipóteses e as soluções.
+
 
 ## 10. Conclusion
 
-Descrever o que foi aprendido e quais conceitos técnicos foram compreendidos.
 
-## 11. Files
 
-- Packet Tracer project (.pkt)
-- Network topology
-- Configuration files
-- Evidence screenshots
